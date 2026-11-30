@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Die Hard Case File</title>
+<meta name="description" content="A mock trial: is Die Hard a Christmas movie? Eleven sourced exhibits, seven defense arguments answered. Rule on each one and file your rebuttal.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="In re Die Hard (1988): Petition to classify as a Christmas movie">
+<meta property="og:description" content="Eleven sourced exhibits. Seven defense arguments, answered. Rule on each one and bring your evidence. Verdict read Christmas Eve.">
+<meta property="og:url" content="https://jmrhodes42.github.io/die-hard-case/">
+<meta property="og:image" content="https://jmrhodes42.github.io/die-hard-case/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, played straight: a court filing, deadpan, every claim sourced
+   IDEA California pleading paper filed in Los Angeles, with real exhibit stickers (yellow for the petitioner, blue for the defense)
+   PICTURE the caption block with its FILED stamp, and the live jury ballot that turns rulings into a comment to post
+   COLOUR white paper, black ink, court-stamp red; sticker yellow and defense blue as the only other hues
+   TYPE Libre Caslon Text for the filing, Special Elite for stamps and stickers
+   LAYOUT laptop: filing column left, ballot sticky right; phone: caption, ballot, exhibits, with a slim verdict bar */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--paper:light-dark(#ffffff,#171a1e);--ink:light-dark(#16181c,#ebe8e1);--soft:light-dark(#555a63,#a9adb5);--rule:light-dark(#d7d9dd,#2c3037);--red:light-dark(#b3121b,#ff5a5f);--margin:light-dark(#e2a3a6,#6b2a2d);--yel:#f4d03f;--yelink:#2a2200;--blue:#2f67d0;--panel:light-dark(#f6f6f4,#1d2025)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Libre Caslon Text",Georgia,"Times New Roman",serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--red);text-underline-offset:3px}
+a:hover{color:var(--red)}
+.wrap{max-width:1240px;margin:0 auto;padding:clamp(20px,3vw,40px) max(4vw,16px) 96px;display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:clamp(24px,3vw,48px);align-items:start}
+.filing{position:relative;padding-left:clamp(28px,4vw,56px)}
+.filing::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;border-left:1px solid var(--margin);border-right:1px solid var(--margin)}
+.atty{font-size:14px;line-height:1.5;color:var(--soft);margin:0 0 28px}
+.atty b{color:var(--ink);font-weight:700}
+.court{text-align:center;font-weight:700;font-size:15px;letter-spacing:.02em;margin:0 0 18px}
+.caption{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);position:relative}
+.caption>div{padding:18px 18px 20px 0}
+.caption>div+div{border-left:1.5px solid var(--ink);padding-left:18px;padding-right:0}
+.caption h1{font-size:clamp(30px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margin:6px 0 10px;text-wrap:balance}
+.caption p{margin:0;font-size:15px;color:var(--soft)}
+.caseno{font-family:"Special Elite",monospace;font-size:16px;color:var(--ink)}
+.stamp{font-family:"Special Elite",monospace;color:var(--red);border:3px solid var(--red);border-radius:6px;padding:6px 12px 4px;display:inline-block;text-transform:uppercase;letter-spacing:.06em;line-height:1.15;transform:rotate(-7deg);opacity:.9;mix-blend-mode:multiply;text-align:center}
+:root[data-theme=dark] .stamp{mix-blend-mode:normal}
+.filed{position:absolute;right:6px;bottom:-26px;font-size:22px;background:color-mix(in srgb,var(--bg) 70%,transparent)}
+.filed small{display:block;font-size:12px;letter-spacing:.04em}
+h2{font-size:clamp(24px,3vw,30px);line-height:1.1;letter-spacing:-.01em;margin:48px 0 12px;text-wrap:balance}
+h3{font-size:19px;line-height:1.25;margin:0 0 6px}
+.lede{font-size:18px;margin:44px 0 0}
+.lede strong{font-weight:700}
+ol.rules{padding-left:1.4em;margin:8px 0 0}
+ol.rules li{margin:0 0 8px}
+.ex{display:grid;grid-template-columns:76px minmax(0,1fr);gap:16px;padding:20px 0;border-top:1px solid var(--rule)}
+.tag{width:76px;height:52px;border-radius:5px;display:grid;place-items:center;font-family:"Special Elite",monospace;line-height:1;text-align:center;box-shadow:0 1px 0 rgba(0,0,0,.18);transform:rotate(-2deg)}
+.tag small{display:block;font-size:11px;margin-bottom:3px}
+.tag span{font-size:24px}
+.p .tag{background:var(--yel);color:var(--yelink)}
+.d .tag{background:var(--blue);color:#fff}
+.ex p{margin:0 0 8px}
+.src{font-size:14px;color:var(--soft);margin:0 0 10px}
+.src a{margin-right:12px;display:inline-block}
+.vote{display:flex;flex-wrap:wrap;gap:8px}
+.vote button,.btn{font:15px/1 "Libre Caslon Text",Georgia,serif;min-height:44px;padding:0 16px;border-radius:6px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.vote button:hover,.btn:hover{background:var(--panel)}
+.vote button:focus-visible,.btn:focus-visible,textarea:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.vote button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.ruling{float:right;margin:-4px 0 8px 14px;font-size:15px}
+.jump{display:flex;flex-wrap:wrap;gap:8px 18px;margin:16px 0 0;font-size:16px}
+.rec .tag{background:var(--panel);color:var(--ink);border:1.5px solid var(--ink)}
+.empty{font-style:italic;color:var(--soft);border-top:1px solid var(--rule);padding-top:14px}
+.final{border:2px solid var(--red);border-radius:8px;padding:18px;margin-top:16px;font-size:19px}
+.final .stamp{font-size:22px;margin-bottom:10px}
+.ruling.lean{color:var(--blue);border-color:var(--blue)}
+blockquote{margin:6px 0 10px;padding-left:14px;border-left:2px solid var(--rule);font-style:italic}
+.closing{font-size:18px}
+.closing p{margin:0 0 10px}
+.side{align-self:stretch}
+.ballot{position:sticky;top:20px;background:var(--panel);border:1.5px solid var(--ink);border-radius:8px;padding:20px}
+.ballot h2{margin:0 0 4px;font-size:22px}
+.ballot .hint{font-size:14px;color:var(--soft);margin:0 0 14px}
+.verdict{font-size:clamp(30px,3.4vw,40px);line-height:1.05;letter-spacing:-.02em;font-weight:700;margin:4px 0 6px}
+.verdict.yes{color:var(--red)}
+.verdict.no{color:var(--blue)}
+.tally{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 14px}
+.tally div{background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:10px}
+.tally b{display:block;font-size:26px;line-height:1;font-variant-numeric:tabular-nums}
+.tally span{display:block;font-size:13px;line-height:1.3;margin-top:4px;color:var(--soft)}
+label{font-size:14px;color:var(--soft);display:block;margin:0 0 6px}
+textarea{width:100%;min-height:150px;font:15px/1.5 "Libre Caslon Text",Georgia,serif;color:var(--ink);background:var(--paper);border:1.5px solid var(--rule);border-radius:6px;padding:10px;resize:vertical}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.btn.primary{background:var(--red);border-color:var(--red);color:#fff}
+.btn.primary:hover{background:color-mix(in srgb,var(--red) 85%,#000)}
+.note{font-size:13px;color:var(--soft);margin:10px 0 0;min-height:1.2em}
+.bar{display:none}
+footer{grid-column:1/-1;font-size:13px;color:var(--soft);border-top:1px solid var(--rule);padding-top:16px}
+@media (max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}.ballot{position:static}.side{order:2}}
+@media (max-width:600px){
+.filing{padding-left:20px}
+.caption{grid-template-columns:minmax(0,1fr)}
+.caption>div+div{border-left:0;border-top:1.5px solid var(--ink);padding-left:0}
+.filed{position:static;justify-self:start;width:max-content;margin:4px 0 18px 6px;font-size:18px}
+.ex{grid-template-columns:minmax(0,1fr);gap:10px}
+.ruling{float:none;display:inline-block;margin:0 0 8px}
+.bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:5;gap:10px;align-items:center;justify-content:space-between;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--panel);border-top:1.5px solid var(--ink);font-size:15px}
+.bar b{font-size:17px}
+}
+@media (prefers-reduced-motion:no-preference){.stamp.land{animation:thunk .35s ease-out}}
+@keyframes thunk{0%{transform:rotate(-7deg) scale(1.5);opacity:0}100%{transform:rotate(-7deg) scale(1);opacity:.9}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<main class="filing">
+<p class="atty"><b>Josh Rhodes</b><br>Counsel for the Petitioner, appearing for himself<br>Vidor, Texas</p>
+<p class="court">IN THE COURT OF PUBLIC OPINION<br>COMMENTS DIVISION</p>
+<section class="caption" aria-label="Case caption">
+<div>
+<p>In re the classification of</p>
+<h1>Die Hard (1988)</h1>
+<p style="color:var(--ink);margin-bottom:10px">a motion picture</p>
+<p>Petitioner: Josh Rhodes.<br>Respondent: "It's just an action movie."</p>
+</div>
+<div>
+<p class="caseno">Case No. 88-0715-XMAS</p>
+<p style="margin-top:10px;color:var(--ink)"><b>Petition to classify as a Christmas movie</b></p>
+<p style="margin-top:10px">Eleven exhibits. Seven defense arguments, answered. Record open until the verdict is read on Christmas Eve.</p>
+</div>
+<div class="stamp filed land" aria-hidden="true">Filed<small>Dec term</small></div>
+</section>
+
+<p class="lede"><strong>The question presented.</strong> Is Die Hard a Christmas movie? The petitioner says yes, and brings the novel, the producer, the studio, both writers, the director, the soundtrack, the script, the sequel and the Library of Congress. The defense brings a July release date, a roast joke and a poll. All of it is below. Rule on each piece yourself.</p>
+<p class="jump"><a href="#exhibits">The exhibits</a><a href="#defense">The defense's case</a><a href="#record">The record</a><a href="#ballot">Your ballot</a></p>
+
+<h2 id="rules">Rules of the court</h2>
+<ol class="rules">
+<li>Any comment counts. To get in the record, open with OBJECTION or SUPPORT and name the exhibit.</li>
+<li>Bring evidence. A source, a scene, a quote with who said it.</li>
+<li>"It just isn't" is a conclusion. Conclusions get struck from the record.</li>
+<li>Argue the evidence, never the juror.</li>
+<li>Better evidence beats the court. If you prove me wrong, I'll rule against myself in public.</li>
+<li>The verdict is read Christmas Eve. The strongest rebuttals go into the record by name.</li>
+</ol>
+
+<h2 id="exhibits">The petitioner's exhibits</h2>
+<div id="pex"></div>
+
+<h2 id="defense">The defense's case, answered</h2>
+<div id="dex"></div>
+
+<h2 id="record">Entered into the record</h2>
+<p class="src" id="recnote">Rebuttals from the comments that bring real evidence go here, with the commenter's first name and last initial. The verdict is read here on Christmas Eve.</p>
+<div id="rec"></div>
+<div id="verdict-final"></div>
+
+<h2 id="closing">Closing statement</h2>
+<div class="closing">
+<p>The book is set on Christmas Eve. The producer ordered Christmas. Both writers say it's a Christmas movie. The director says it turned into one. The score rings sleigh bells over gunfire. The studio now sells it as the greatest Christmas story ever told, and the Library of Congress calls it "perfect for the Christmas holidays."</p>
+<p>The defense has a July release date, a joke from a roast, and a poll that weakens the younger the jury gets.</p>
+<p>The petitioner asks the jury to find Die Hard a Christmas movie. Disagree? File your objection. Bring evidence.</p>
+</div>
+</main>
+
+<aside class="side">
+<section class="ballot" id="ballot" aria-label="Your jury ballot">
+<h2>Your ballot</h2>
+<p class="hint">Rule on each exhibit and each defense argument. Your verdict and your comment build here.</p>
+<div class="verdict" id="vtxt">Undecided</div>
+<div class="tally">
+<div><b id="t1">0</b><span>exhibits that persuade you</span></div>
+<div><b id="t2">0</b><span>exhibits you reject</span></div>
+<div><b id="t3">0</b><span>defense arguments overruled</span></div>
+<div><b id="t4">0</b><span>defense arguments sustained</span></div>
+</div>
+<label for="cmt">Your filing, ready to paste in the comments</label>
+<textarea id="cmt" spellcheck="true"></textarea>
+<div class="row">
+<button class="btn primary" id="copy" type="button">Copy my filing</button>
+<button class="btn" id="reset" type="button">Clear my rulings</button>
+</div>
+<p class="note" id="note" role="status"></p>
+</section>
+</aside>
+
+<footer>A fan's mock trial, argued from public reporting. Not affiliated with 20th Century Studios or anyone in the film. Quotes are short and linked to where they were said. Your rulings stay in your own browser.</footer>
+</div>
+
+<div class="bar" aria-hidden="false"><span>Verdict: <b id="btxt">Undecided</b></span><a class="btn primary" href="#ballot" style="display:inline-flex;align-items:center;text-decoration:none">File it</a></div>
+
+<script>
+{
+const P=[
+{id:"A",h:"Christmas came first. It's in the book.",b:"<p>Before the movie there was Roderick Thorp's 1979 novel <i>Nothing Lasts Forever</i>. A retired New York detective flies to Los Angeles on Christmas Eve to see his daughter. Armed men take her office Christmas party. Christmas was in the book nine years before the movie.</p>",s:[["Wikipedia: the novel","https://en.wikipedia.org/wiki/Nothing_Lasts_Forever_(Thorp_novel)"],["Bookreporter","https://www.bookreporter.com/reviews/nothing-lasts-forever"]]},
+{id:"B",h:"The producer ordered the setting.",b:"<p>Producer Lloyd Levin required the Christmas-in-Los-Angeles setting. Screenwriter Jeb Stuart says Levin even wanted the movie to end in snow. In Los Angeles.</p>",s:[["Wikipedia: Die Hard","https://en.wikipedia.org/wiki/Die_Hard"],["AV Club, 2023","https://www.avclub.com/die-hard-jeb-stuart-interview-35-year-anniversary-1850633919"]]},
+{id:"C",h:"Every minute happens on Christmas Eve.",b:"<p>Stuart's first draft spanned three days. Director John McTiernan cut it to one night: Christmas Eve, at a Christmas party. Co-writer Steven E. de Souza measured it against <i>White Christmas</i>. Screen time at Christmas: <i>White Christmas</i>, the first and final scenes. Die Hard, all of it.</p>",s:[["Wikipedia: Die Hard","https://en.wikipedia.org/wiki/Die_Hard"],["de Souza's checklist","https://bosshunting.com.au/entertainment/movies/die-hard-christmas-movie"]]},
+{id:"D",h:"More Christmas songs than 99.2% of movies.",b:"<p>Run-DMC's <i>Christmas in Hollis</i>. <i>Winter Wonderland</i>. A whistled stretch of <i>Jingle Bells</i>. <i>Let It Snow</i> over the end credits. Film data researcher Stephen Follows checked song listings for about three quarters of the movies released over thirty years. 95.5% had no Christmas songs at all. Die Hard has more Christmas songs than 99.2% of the movies he checked. Michael Kamen's score runs sleigh bells under the gunfire.</p>",s:[["Stephen Follows","https://stephenfollows.com/using-data-to-determine-if-die-hard-is-a-christmas-movie/"],["Classic FM","https://classicfm.com/discover-music/periods-genres/film-tv/die-hard-christmas-movie-beethoven-soundtrack"]]},
+{id:"E",h:"The script says Christmas more than it says kill.",b:"<p>Follows counted. \"Christmas\": 18 times. \"Kill\": 13. \"Shoot\": 12. \"Die\": 5. He logged 21 Christmas items on screen. Santa hats. Trees. The holiday gift tape McClane uses to strap a gun to his back. Counsel concedes \"gun\" appears 73 times. It's a busy season.</p>",s:[["Stephen Follows","https://stephenfollows.com/using-data-to-determine-if-die-hard-is-a-christmas-movie/"],["NBC News","https://www.nbcnews.com/news/all/debate-over-which-films-are-christmas-movies-continues-die-hard-n948126"]]},
+{id:"F",h:"Both screenwriters say yes.",b:"<p>Jeb Stuart:</p><blockquote>\"In my telling of it, yeah baby, it was always a Christmas movie.\"</blockquote><p>Steven E. de Souza's test: if Die Hard isn't a Christmas movie, neither is <i>White Christmas</i>.</p>",s:[["Task & Purpose, 2020","https://taskandpurpose.com/culture/die-hard-christmas-movie-script/"],["Stephen Follows","https://stephenfollows.com/using-data-to-determine-if-die-hard-is-a-christmas-movie/"]]},
+{id:"G",h:"The director says it became one.",b:"<p>In a 2020 video for the American Film Institute, McTiernan said they hadn't set out to make a Christmas movie, but</p><blockquote>\"the joy that came from it is what turned it into a Christmas movie.\"</blockquote><p>He also traced McClane back to George Bailey in <i>It's a Wonderful Life</i>.</p>",s:[["NME","https://www.nme.com/news/film/die-hard-director-weighs-in-on-christmas-film-debate-2841135"],["CinemaBlend","https://cinemablend.com/news/2560364/die-hard-director-explains-how-the-bruce-willis-classic-became-a-christmas-movie"]]},
+{id:"H",h:"The studio ruled on it in 2018.",b:"<p>For the 30th anniversary, 20th Century Fox recut the trailer as \"The Greatest Christmas Story Ever Told.\" Fox told ABC News the point was to end the debate, and said it plainly: Die Hard is a Christmas movie. The Blu-ray shipped in an ugly-Christmas-sweater slipcase with four holiday cards inside.</p>",s:[["ABC7","https://abc7news.com/4935587"],["Nerdist","https://nerdist.com/article/die-hard-official-trailer-confirms-christmas-movie/"]]},
+{id:"I",h:"The Library of Congress filed it under the holidays.",b:"<p>In 2017 Die Hard entered the National Film Registry, preserved by the Library of Congress as culturally, historically or aesthetically significant. The announcement called it \"perfect for the Christmas holidays.\" That's the federal government.</p>",s:[["CBS News","https://www.cbsnews.com/news/titanic-spartacus-superman-added-to-national-film-registry"],["Library of Congress","https://blogs.loc.gov/now-see-hear/2018/12/die-hard-national-film-registry-29/"]]},
+{id:"J",h:"The sequel did it again.",b:"<p><i>Die Hard 2</i>, released July 4, 1990. Terrorists, an airport, Holly on a plane, Christmas Eve. Two summer releases, two Christmas Eves. The franchise has priors.</p>",s:[["Box Office Mojo","https://www.boxofficemojo.com/release/rl675905537/weekend"],["Wikipedia: Die Hard 2","https://en.wikipedia.org/wiki/Die_Hard_2"]]},
+{id:"K",h:"It's a story about getting home for Christmas.",b:"<p>A New York cop flies across the country on Christmas Eve to patch things up with his estranged wife. Her name is Holly. Stuart cracked the story after a fight with his own wife and a near wreck on the freeway. A man fights with his wife and refuses to let it end there. Take out the guns and that's a holiday movie.</p>",s:[["AV Club, 2023","https://www.avclub.com/die-hard-jeb-stuart-interview-35-year-anniversary-1850633919"],["The Conversation","https://theconversation.com/nine-reasons-why-die-hard-really-is-a-christmas-film-173801"]]}
+];
+const D=[
+{id:"1",h:"\"It came out in July.\"",r:"Overruled",b:"<p><i>Miracle on 34th Street</i> opened May 2, 1947. Same studio, 20th Century Fox. Studio head Darryl Zanuck figured more people went to the movies in warm weather, so Santa Claus opened in the spring. Nobody calls <i>Miracle</i> a spring movie.</p>",s:[["Box Office Mojo","https://www.boxofficemojo.com/release/rl4251092481"],["Cheat Sheet","https://www.cheatsheet.com/news/miracle-34th-street-originally-released-despite-classic-christmas-film.html"],["NBC News","https://www.nbcnews.com/news/all/debate-over-which-films-are-christmas-movies-continues-die-hard-n948126"]]},
+{id:"2",h:"\"Bruce Willis said it isn't.\"",r:"Overruled",b:"<p>He said it at his own Comedy Central Roast in July 2018, as the closing bit of a comedy show. De Souza's read: \"I think he said that to be funny and be trolling.\" Willis didn't write it, direct it or release it. And his favorite scene, by his own account, is the one where McClane chokes up and asks Al to tell Holly he's sorry. On Christmas Eve.</p>",s:[["NME","https://www.nme.com/news/film/bruce-willis-die-hard-not-christmas-movie-2354767"],["Final Draft","https://www.finaldraft.com/blog/steven-e-de-souza-die-hard-is-a-christmas-movie"],["Far Out","https://faroutmagazine.co.uk/bruce-willis-names-favourite-die-hard-moment-thought-that-interesting-scene/"]]},
+{id:"3",h:"\"The cinematographer agrees with Willis.\"",r:"Witness recanted",b:"<p>Jan de Bont told Yahoo in 2020 that calling it a Christmas movie was \"a little far-fetched.\" In 2023, Peter Billingsley, Ralphie from <i>A Christmas Story</i>, told PEOPLE he talked de Bont around. De Bont now calls it a Christmas movie. De Bont also remembered McTiernan playing lots of Christmas music on set.</p>",s:[["Yahoo, 2020","https://www.yahoo.com/now/die-hard-isnt-a-christmas-movie-jan-de-bont-185602423.html"],["Yahoo, on set","https://ca.news.yahoo.com/is-die-hard-a-christmas-movie-cinematographer-jan-de-bont-says-its-far-fetched-174557485.html"],["PEOPLE, 2023","https://ca.news.yahoo.com/die-hard-christmas-movie-films-170000644.html"]]},
+{id:"4",h:"\"Most people say no.\"",r:"Sustained in part",lean:1,b:"<p>True, and counsel won't hide it. Morning Consult, 2018: 25% yes, 62% no. YouGov, 2023, asking only people who've seen it: 39% yes, 50% no. Different pollsters ask different questions, so don't stack these. Among viewers the gap is 11 points. Under 30, the petitioner wins: 56% say yes.</p>",s:[["Morning Consult","https://pro.morningconsult.com/articles/no-die-hard-isnt-christmas-movie-most-people-say"],["YouGov, 2023","https://yougov.com/en-us/articles/48187-die-hard-christmas-movie-might-depend-age"]]},
+{id:"5",h:"\"Fox never sold it as a Christmas movie.\"",r:"Sustained as to 1988",lean:1,b:"<p>Follows checked. No Christmas on the original posters, none in the taglines. In 1988, Fox sold an action movie. Fox also hid the Christmas setting of <i>Miracle on 34th Street</i> in its 1947 ads. And in 2018, Fox changed its plea. See Exhibit H.</p>",s:[["Stephen Follows","https://stephenfollows.com/using-data-to-determine-if-die-hard-is-a-christmas-movie/"],["Cheat Sheet","https://www.cheatsheet.com/news/miracle-34th-street-originally-released-despite-classic-christmas-film.html"]]},
+{id:"6",h:"\"Christmas is just the backdrop.\"",r:"Overruled",b:"<p>Take Christmas out and the plot has no reason to happen. The party is why Holly is still at the office, why McClane walks into that building, and why the hostages are all in one room. Hans Gruber himself says it out loud when the vault opens:</p><blockquote>\"It's Christmas, Theo. It's the time of miracles.\"</blockquote>",s:[["Wikipedia: Die Hard","https://en.wikipedia.org/wiki/Die_Hard"]]},
+{id:"7",h:"\"No snow, no Santa, no message.\"",r:"Overruled",b:"<p>Santa: McClane sends a dead man down the elevator in a Santa hat, with \"Now I have a machine gun. Ho-ho-ho.\" across his sweatshirt. Snow: <i>Let It Snow</i> over the credits. Message: a man admits he never told his wife he was sorry, and spends Christmas Eve bleeding for the chance to say it. <i>White Christmas</i> has two Christmas songs. Die Hard has four.</p>",s:[["Stephen Follows","https://stephenfollows.com/using-data-to-determine-if-die-hard-is-a-christmas-movie/"],["de Souza's checklist","https://bosshunting.com.au/entertainment/movies/die-hard-christmas-movie"]]}
+];
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const src=s=>'<p class="src">Sources: '+s.map(x=>'<a href="'+esc(x[1])+'" target="_blank" rel="noopener">'+esc(x[0])+'</a>').join('')+'</p>';
+document.getElementById('pex').innerHTML=P.map(e=>'<article class="ex p" id="ex-'+e.id+'"><div class="tag" aria-hidden="true"><div><small>Exhibit</small><span>'+e.id+'</span></div></div><div><h3><span class="sr">Exhibit '+e.id+'. </span>'+e.h+'</h3>'+e.b+src(e.s)+'<div class="vote" role="group" aria-label="Your ruling on Exhibit '+e.id+'"><button type="button" data-k="P'+e.id+'" data-v="y" aria-pressed="false">Persuasive</button><button type="button" data-k="P'+e.id+'" data-v="n" aria-pressed="false">Not persuasive</button></div></div></article>').join('');
+document.getElementById('dex').innerHTML=D.map(e=>'<article class="ex d" id="def-'+e.id+'"><div class="tag" aria-hidden="true"><div><small>Defense</small><span>'+e.id+'</span></div></div><div><span class="stamp ruling'+(e.lean?' lean':'')+'">'+e.r+'</span><h3>'+e.h+'</h3>'+e.b+src(e.s)+'<div class="vote" role="group" aria-label="Your ruling on defense argument '+e.id+'"><button type="button" data-k="D'+e.id+'" data-v="o" aria-pressed="false">I overrule it</button><button type="button" data-k="D'+e.id+'" data-v="s" aria-pressed="false">I sustain it</button></div></div></article>').join('');
+document.querySelectorAll('.sr').forEach(n=>{n.style.cssText='position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)'});
+const REC=[
+];
+const VERDICT="";
+const recEl=document.getElementById('rec');
+if(REC.length===0){recEl.innerHTML='<p class="empty">No filings entered yet. The first rebuttal with real evidence goes here.</p>'}
+else{recEl.innerHTML=REC.map(r=>r.type==='evidence'?'<article class="ex p" id="ex-'+esc(r.exhibit)+'"><div class="tag" aria-hidden="true"><div><small>Exhibit</small><span>'+esc(r.exhibit)+'</span></div></div><div><span class="stamp ruling">New evidence</span><h3>'+esc(r.title)+'</h3><p>'+esc(r.text)+'</p>'+(r.answer?'<blockquote>'+esc(r.answer)+'</blockquote>':'')+'<p class="src">Entered '+esc(r.date)+(r.in_reply?', in reply to '+esc(r.in_reply):'')+(r.src?'. Source: <a href="'+esc(r.src)+'" target="_blank" rel="noopener">'+esc(r.srcname||'link')+'</a>':'')+'</p></div></article>':'<article class="ex rec"><div class="tag" aria-hidden="true"><div><small>Filed</small><span>'+esc(r.exhibit)+'</span></div></div><div><span class="stamp ruling'+(r.ruling==='Sustained'?' lean':'')+'">'+esc(r.ruling)+'</span><h3>'+esc(r.who)+', on '+esc(r.platform)+'</h3><blockquote>'+esc(r.text)+'</blockquote>'+(r.answer?'<p>'+esc(r.answer)+'</p>':'')+'<p class="src">'+esc(r.date)+'</p></div></article>').join('')}
+if(VERDICT){document.getElementById('verdict-final').innerHTML='<div class="final"><span class="stamp land">Verdict</span><p>'+esc(VERDICT)+'</p></div>'}
+const KEY='dh-case-rulings';
+let R={};
+try{R=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){R={}}
+let edited=false;
+const cmt=document.getElementById('cmt');
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(R))}catch(e){}};
+const draw=()=>{
+document.querySelectorAll('.vote button').forEach(b=>b.setAttribute('aria-pressed',R[b.dataset.k]===b.dataset.v?'true':'false'));
+const py=P.filter(e=>R['P'+e.id]==='y').map(e=>e.id),pn=P.filter(e=>R['P'+e.id]==='n').map(e=>e.id);
+const dov=D.filter(e=>R['D'+e.id]==='o').map(e=>e.id),dsu=D.filter(e=>R['D'+e.id]==='s').map(e=>e.id);
+const n=py.length+pn.length+dov.length+dsu.length,pro=py.length+dov.length,con=pn.length+dsu.length;
+let v='Undecided',cls='';
+if(n>=1){if(pro>con){v='Christmas movie';cls='yes'}else if(con>pro){v='Not a Christmas movie';cls='no'}else{v='Hung jury'}}
+const vt=document.getElementById('vtxt');vt.textContent=v;vt.className='verdict '+cls;
+document.getElementById('btxt').textContent=v;
+document.getElementById('t1').textContent=py.length;document.getElementById('t2').textContent=pn.length;
+document.getElementById('t3').textContent=dov.length;document.getElementById('t4').textContent=dsu.length;
+if(edited===false){
+const L=['JUROR\'S VERDICT: '+(n>=1?v:'still deliberating')+'.'];
+if(py.length)L.push('Persuaded by Exhibit'+(py.length>1?'s ':' ')+py.join(', ')+'.');
+if(dsu.length)L.push('I sustain Defense '+dsu.join(', ')+'.');
+if(pn.length)pn.forEach(id=>L.push('OBJECTION to Exhibit '+id+': my evidence is '));
+else if(cls==='yes')L.push('SUPPORT: the exhibit the petitioner missed is ');
+else L.push('OBJECTION: my evidence is ');
+cmt.value=L.join('\n');
+}
+};
+document.addEventListener('click',ev=>{
+const b=ev.target.closest('.vote button');if(b===null)return;
+const k=b.dataset.k;R[k]=R[k]===b.dataset.v?undefined:b.dataset.v;if(R[k]===undefined)delete R[k];
+save();draw();
+});
+cmt.addEventListener('input',()=>{edited=true});
+const note=document.getElementById('note');
+document.getElementById('copy').addEventListener('click',async()=>{
+try{await navigator.clipboard.writeText(cmt.value);note.textContent='Copied. Paste it in the comments and finish your argument.'}
+catch(e){cmt.focus();cmt.select();note.textContent='Your browser blocked copying. The text is selected: copy it by hand.'}
+});
+document.getElementById('reset').addEventListener('click',()=>{R={};edited=false;save();draw();note.textContent='Rulings cleared.'});
+draw();
+}
+</script>
+</body>
+</html>
